@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    overflow: hidden;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        180deg,
+        #a9ddff 0%,
+        #ccecff 45%,
+        #edf9ff 100%
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* กล่องหลัก */
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* การ์ด */
+
+.alarm-card {
+    width: 430px;
+    max-width: 95%;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    border: 2px solid rgba(255, 255, 255, 0.8);
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 20px 50px rgba(79, 157, 205, 0.25);
+
+    backdrop-filter: blur(15px);
+
+    animation: appear 1s ease;
+}
+
+/* พระอาทิตย์ */
+
+.sun {
+    font-size: 70px;
+
+    animation: floating 3s ease-in-out infinite;
+}
+
+/* Good morning */
+
+.good-morning {
+    margin-top: 10px;
+
+    color: #62a9d6;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+/* หัวข้อ */
+
+h1 {
+    margin-top: 10px;
+
+    color: #438fbd;
+
+    font-size: 38px;
+}
+
+/* ข้อความ */
+
+.message {
+    margin-top: 15px;
+
+    color: #62869b;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+/* นาฬิกา */
+
+.clock {
+    margin-top: 25px;
+
+    padding: 15px;
+
+    background: #e7f6ff;
+
+    border-radius: 20px;
+
+    color: #438fbd;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+/* ปุ่ม */
+
+button {
+    margin-top: 25px;
+
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #75c4ef;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 20px rgba(79, 160, 207, 0.3);
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px) scale(1.05);
+
+    background: #5bb4e7;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ข้อความหลังตื่น */
+
+.wake-message {
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 18px;
+
+    background: #e3f5ff;
+
+    border-radius: 20px;
+
+    color: #438fbd;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    animation: pop 0.5s ease;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 25px;
+
+    color: #9bc4dc;
+
+    font-size: 12px;
+}
+
+/* เมฆ */
+
+.cloud {
+    position: absolute;
+
+    font-size: 70px;
+
+    opacity: 0.8;
+
+    animation: cloudMove 8s ease-in-out infinite;
+}
+
+.cloud1 {
+    top: 10%;
+    left: 8%;
+}
+
+.cloud2 {
+    top: 70%;
+    right: 8%;
+
+    font-size: 55px;
+
+    animation-delay: 2s;
+}
+
+.cloud3 {
+    top: 25%;
+    right: 15%;
+
+    font-size: 45px;
+
+    animation-delay: 4s;
+}
+
+/* Animation */
+
+@keyframes appear {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+}
+
+@keyframes pop {
+
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+@keyframes cloudMove {
+
+    0%, 100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(20px);
+    }
+
+}
